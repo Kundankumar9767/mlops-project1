@@ -123,7 +123,7 @@ class TrainPipeline:
             model_pusher_artifact = model_pusher.initiate_model_pusher()
             return model_pusher_artifact
         except Exception as e:
-            raise MyException(e, sys)
+            raise MyException(e, sys) 
 
     def run_pipeline(self, ) -> None:
         """
